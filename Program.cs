@@ -17,11 +17,11 @@ foreach (var cadete in Cadetes)
     Console.WriteLine(cadete);
 }
 
-Micadeteria.TomarPedido("Yazmin", "Prospero Mena", "3814411391", "-", "Milanesa");//Se agregaa el cadete a lista
+Micadeteria.TomarPedido("Yazmin", "Prospero Mena", "3814411392", "-", "Milanesa");//Se agregaa el cadete a lista
 
 Micadeteria.AsignarPedidoACadete(2, 1);
 
-Micadeteria.TomarPedido("Pepe", "9 de julio", "3814411391", "-", "Milanesa");
+Micadeteria.TomarPedido("Marcela", "9 de julio", "3814411391", "-", "Milanesa");
 
 Micadeteria.AsignarPedidoACadete(2, 2);
 
